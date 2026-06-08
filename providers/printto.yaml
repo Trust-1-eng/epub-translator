@@ -1,0 +1,46 @@
+# Provider: printto.ua (online print-on-demand service, Ukraine)
+# Used by epub_translator/steps/final_audit.py and runner.py.
+name: printto.ua
+homepage: https://printto.ua
+
+# File size limit per submitted artefact.
+max_file_size_mb: 1000
+
+# Print shops fold each sheet to produce 2 pages, so total page count must be even.
+require_even_pages: true
+
+# Supported page formats. Keys are used as --format arguments.
+formats:
+  A5:
+    name: A5
+    width_mm: 148
+    height_mm: 210
+  B5_printto:
+    name: B5 (printto custom)
+    width_mm: 170
+    height_mm: 240
+
+# Cover PNG requirements.
+cover:
+  min_dpi: 300
+  min_size_mm:
+    width: 148
+    height: 210
+
+# English phrases that often remain untranslated in <guide> after a partial run.
+guide_english_words:
+  - Cover
+  - Acknowledgements
+  - Acknowledgments
+  - Foreword
+  - Preface
+  - Introduction
+  - Contents
+  - Table of Contents
+  - Title Page
+
+# Regex patterns that match English chapter titles in toc.ncx.
+toc_english_patterns:
+  - "Chapter \\d"
+  - "PART \\d"
+  - "SPEED SECRET"

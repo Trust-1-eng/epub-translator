@@ -1,0 +1,42 @@
+# Secrets
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Build
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pipeline artefacts
+out/
+*.epub
+*.pdf
+
+# Cover artwork stays out of the repo by default; opt-in for examples/
+*.png
+*.jpg
+*.jpeg
+!examples/**/*.png
+!docs/**/*.png
+
+# Backups
+*.backup
+*.bak
+*~
+
+# Working / reference clutter
+_scripts_reference/
